@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Blossom Flower Shop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #ff6b6b, #ffa500);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            padding: 40px;
+        }
+        .products {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .product-card {
+            border: 2px solid #ff6b6b;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(255,107,107,0.3);
+        }
+        .product-card h3 {
+            color: #ff6b6b;
+            margin-bottom: 10px;
+        }
+        .product-card .price {
+            font-size: 1.3em;
+            color: #ffa500;
+            font-weight: bold;
+        }
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+        }
+        .info-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #ff6b6b;
+        }
+        .info-box h3 {
+            color: #ff6b6b;
+            margin-bottom: 10px;
+        }
+        button {
+            background: linear-gradient(135deg, #ff6b6b, #ffa500);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: opacity 0.3s;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌸 Bloom & Blossom 🌸</h1>
+            <p>Your Premium Flower Shop</p>
+        </header>
+        
+        <div class="content">
+            <div class="products">
+                <h2>Our Collections</h2>
+                <div class="product-card">
+                    <h3>🌹 Red Roses Bouquet</h3>
+                    <p>12 premium red roses with green foliage</p>
+                    <p class="price">$49.99</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <h3>🌼 Sunflower Bundle</h3>
+                    <p>Bright and cheerful sunflower arrangement</p>
+                    <p class="price">$39.99</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <h3>💐 Mixed Seasonal</h3>
+                    <p>Beautiful mix of seasonal flowers</p>
+                    <p class="price">$59.99</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+            
+            <div class="info">
+                <div class="info-box">
+                    <h3>📍 Location</h3>
+                    <p>123 Flower Street, Garden City, GC 12345</p>
+                </div>
+                <div class="info-box">
+                    <h3>📞 Contact Us</h3>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: hello@bloomandBlossom.com</p>
+                </div>
+                <div class="info-box">
+                    <h3>🚚 Delivery</h3>
+                    <p>Same-day delivery available for orders before 12 PM</p>
+                    <button style="width: 100%; margin-top: 10px;">Order Now</button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2024 Bloom & Blossom Flower Shop. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
